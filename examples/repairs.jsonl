@@ -1,0 +1,24 @@
+{"id":"R01","date":"2025-03-03","bike":"road","job":"brakes","minutes":35,"parts":["cable"],"text":"Front brake squeals. Owner says it sounds like a gull. It does."}
+{"id":"R02","date":"2025-03-04","bike":"cargo","job":"wheel","minutes":95,"parts":["spoke","spoke","rim tape"],"text":"Rear wheel out of true after carrying a piano stool and a child on the piano stool."}
+{"id":"R03","date":"2025-03-04","bike":"child's","job":"puncture","minutes":15,"parts":["patch"],"text":"Puncture. The nail was brought in with the bike, in a matchbox."}
+{"id":"R04","date":"2025-03-06","bike":"touring","job":"gears","minutes":50,"parts":["cable","housing"],"text":"Will not stay in third. Bent hanger, probably from the train."}
+{"id":"R05","date":"2025-03-07","bike":"road","job":"puncture","minutes":15,"parts":["tube"],"text":"Third puncture this month from the same commuter. Found glass in the tyre and showed him."}
+{"id":"R06","date":"2025-03-10","bike":"folding","job":"hinge","minutes":70,"parts":["hinge pin"],"text":"Folds when it should not."}
+{"id":"R07","date":"2025-03-11","bike":"tandem","job":"chain","minutes":80,"parts":["chain","chain"],"text":"Both chains stretched. The front rider blames the back rider and the back rider was not present."}
+{"id":"R08","date":"2025-03-12","bike":"road","job":"brakes","minutes":25,"parts":["pads"],"text":"Pads worn to the metal."}
+{"id":"R09","date":"2025-03-14","bike":"cargo","job":"brakes","minutes":60,"parts":["pads","rotor"],"text":"Brakes fade on the hill by the school. Changed the rotor and rode it down with sandbags."}
+{"id":"R10","date":"2025-03-17","bike":"child's","job":"stabilisers","minutes":10,"parts":[],"text":"Stabilisers off. Child wanted to watch and then wanted them back on."}
+{"id":"R11","date":"2025-03-18","bike":"child's","job":"stabilisers","minutes":10,"parts":[],"text":"Same child, same stabilisers. Off again, and this time they stayed off."}
+{"id":"R12","date":"2025-03-19","bike":"touring","job":"wheel","minutes":110,"parts":["hub","spoke"],"text":"New hub laced into the old rim. She has ridden it to two coasts and did not want a new one."}
+{"id":"R13","date":"2025-03-21","bike":"road","job":"gears","minutes":40,"parts":["cable"],"text":"Skips under load. Cable had frayed inside the shifter."}
+{"id":"R14","date":"2025-03-24","bike":"folding","job":"puncture","minutes":30,"parts":["tube"],"text":"Small wheel, tight tyre, sore thumbs."}
+{"id":"R15","date":"2025-03-25","bike":"cargo","job":"chain","minutes":45,"parts":["chain"],"text":"Chain full of sand. The bike lives on the beach and so, it seems, does the family."}
+{"id":"R16","date":"2025-04-01","bike":"road","job":"noise","minutes":120,"parts":[],"text":"A click, once a turn, only on Tuesdays. Took everything apart. It was a key in the saddle bag."}
+{"id":"R17","date":"2025-04-02","bike":"touring","job":"brakes","minutes":45,"parts":["cable","pads"],"text":"Full brake service before a long trip. Packed him a spare cable and wrote down how to fit it."}
+{"id":"R18","date":"2025-04-03","bike":"child's","job":"puncture","minutes":15,"parts":["patch"],"text":"Another nail, another matchbox."}
+{"id":"R19","date":"2025-04-07","bike":"tandem","job":"saddle","minutes":20,"parts":["seat post"],"text":"Rear saddle slipping down so slowly that they had each thought the other was growing."}
+{"id":"R20","date":"2025-04-08","bike":"cargo","job":"wheel","minutes":130,"parts":["rim","spoke"],"text":"Rebuilt the rear wheel with a stronger rim. Same piano stool, heavier child."}
+{"id":"R21","date":"2025-04-10","bike":"road","job":"brakes","minutes":20,"parts":["pads"],"text":"Pads."}
+{"id":"R22","date":"2025-04-11","bike":"folding","job":"hinge","minutes":55,"parts":["hinge pin"],"text":"Folds when it should not, again. Different bike, same maker. Wrote to them."}
+{"id":"R23","date":"2025-04-14","bike":"road","job":"gears","minutes":30,"parts":["housing"],"text":"Indexing off after a wash with a hose. Dried it out and set it up."}
+{"id":"R24","date":"2025-04-15","bike":"touring","job":"noise","minutes":65,"parts":["bearing"],"text":"Grinding from the bottom bracket. The bearing came out as a powder."}

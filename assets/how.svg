@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 576" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" role="img"><title>How a handle works</title><desc>Three handles hang from one another. Journal holds the notes. April keeps Journal and one step, between April 1 and April 30. Umbrellas keeps April and one step, kind umbrella. The label and the notes are both worked out from those steps.</desc>
+<rect width="880" height="576" rx="20" fill="#0f1012"/>
+<text x="44" y="54" fill="#b4b8c1">Handle</text>
+<text x="290" y="54" fill="#b4b8c1">What it keeps</text>
+<path d="M44 104 l16 -23 h150 a9 9 0 0 1 9 9 v28 a9 9 0 0 1 -9 9 h-150z" fill="#8fb8ff"/><circle cx="62" cy="104" r="4.5" fill="#0f1012"/><text x="78" y="111" fill="#0f1830" font-weight="700">Journal</text>
+<path d="M100 127 V165" stroke="#8fb8ff" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="290" y="111" fill="#f1efe8">the collection, 700 notes</text>
+<path d="M44 188 l16 -23 h150 a9 9 0 0 1 9 9 v28 a9 9 0 0 1 -9 9 h-150z" fill="#8fb8ff"/><circle cx="62" cy="188" r="4.5" fill="#0f1012"/><text x="78" y="195" fill="#0f1830" font-weight="700">April</text>
+<path d="M100 211 V249" stroke="#8fb8ff" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="290" y="182" fill="#f1efe8">Journal, and one step:</text>
+<text x="290" y="209" fill="#8fb8ff">between April 1 and April 30</text>
+<path d="M44 272 l16 -23 h150 a9 9 0 0 1 9 9 v28 a9 9 0 0 1 -9 9 h-150z" fill="#8fb8ff"/><circle cx="62" cy="272" r="4.5" fill="#0f1012"/><text x="78" y="279" fill="#0f1830" font-weight="700">Umbrellas</text>
+<text x="290" y="266" fill="#f1efe8">April, and one step:</text>
+<text x="290" y="293" fill="#8fb8ff">kind umbrella</text>
+<rect x="20" y="326" width="840" height="230" rx="16" fill="#17181c"/>
+<text x="44" y="366" fill="#b4b8c1">What it works out when asked</text>
+<text x="44" y="408" fill="#f1efe8" font-weight="700">Its label</text>
+<text x="610" y="408" fill="#f1efe8" font-weight="700">Its notes</text>
+<text x="44" y="444" fill="#f1efe8">Umbrellas: 20 notes. Journal, between</text>
+<text x="44" y="473" fill="#f1efe8">April 1 and April 30, kind umbrella.</text>
+<path fill="none" stroke="#8fb8ff" stroke-width="15" stroke-linecap="round" d="M617.5 435.5h17M659.5 435.5h17M701.5 435.5h17M743.5 435.5h17M785.5 435.5h17M617.5 460.5h17M659.5 460.5h17M701.5 460.5h17M743.5 460.5h17M785.5 460.5h17M617.5 485.5h17M659.5 485.5h17M701.5 485.5h17M743.5 485.5h17M785.5 485.5h17M617.5 510.5h17M659.5 510.5h17M701.5 510.5h17M743.5 510.5h17M785.5 510.5h17"/>
+</svg>

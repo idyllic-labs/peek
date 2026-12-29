@@ -1,0 +1,41 @@
+{
+  "name": "peek",
+  "version": "0.1.0",
+  "description": "Lets an AI narrow, count and search your data without loading it into the prompt.",
+  "license": "MIT",
+  "repository": "github:idyllic-labs/peek",
+  "homepage": "https://idylliclabs.com/projects/peek",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./files": "./src/files.ts",
+    "./mcp": "./src/mcp.ts"
+  },
+  "bin": {
+    "peek": "src/cli.ts"
+  },
+  "engines": {
+    "bun": ">=1.2"
+  },
+  "scripts": {
+    "play": "bun src/cli.ts",
+    "test": "bun test",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.6.0"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "llm",
+    "agents",
+    "context",
+    "mcp",
+    "handles"
+  ]
+}
